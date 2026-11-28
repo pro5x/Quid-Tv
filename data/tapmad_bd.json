@@ -1,32 +1,15 @@
 {
     "HeaderInfo": {
         "PlaylistName": "Tapmad Matches Metadata",
-        "LastUpdate": "10:45 PM 28-11-2026",
+        "LastUpdate": "11:00 PM 28-11-2026",
         "Telegram": "https://t.me/livesportsplay",
         "Owner": "Albatr0sss"
     },
     "Stats": {
-        "LiveCount": 3,
+        "LiveCount": 2,
         "UpcomingCount": 15
     },
     "Matches": [
-        {
-            "EntityId": 20266,
-            "VideoName": "Al-Ettifaq vs Al-Hilal",
-            "CategoryName": "Saudi Pro League 2026/27",
-            "StageName": "MATCHDAY 13",
-            "EventStartDate": "2026-11-28 20:20:00",
-            "Description": "The  match of the Saudi Pro League  brings together some of the biggest football clubs and stars for another exciting season of top-flight Saudi football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Al-Ettifaq vs Al-Hilal live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795677914540x302.jpg",
-            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1795677914540x302.jpg",
-            "IsFreeToWatch": false,
-            "Status": "Live",
-            "CategoryId": 799,
-            "UrlSlug": "saudi-pro-league--al-ettifaq-vs-al-hilal-live",
-            "stream_url": [
-                "https://serieAleague.akamaized.net/hls/live/2107107/tap-BK-PSL-D1-E/master.m3u8"
-            ]
-        },
         {
             "EntityId": 20252,
             "VideoName": "Malaga vs Athletic",
@@ -60,34 +43,6 @@
             "stream_url": [
                 "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
             ]
-        },
-        {
-            "EntityId": 20267,
-            "VideoName": "Al-Ahli vs Al-Taawoun",
-            "CategoryName": "Saudi Pro League 2026/27",
-            "StageName": "MATCHDAY 13",
-            "EventStartDate": "2026-11-28 23:30:00",
-            "Description": "The  match of the Saudi Pro League  brings together some of the biggest football clubs and stars for another exciting season of top-flight Saudi football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Al-Ahli vs Al-Taawoun live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795678020540x302.jpg",
-            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1795678020540x302.jpg",
-            "IsFreeToWatch": false,
-            "Status": "Upcoming",
-            "CategoryId": 799,
-            "UrlSlug": "saudi-pro-league--al-ahli-vs-al-taawoun-live"
-        },
-        {
-            "EntityId": 20253,
-            "VideoName": "Elche vs Atletico Madrid",
-            "CategoryName": "LaLiga 2026/27",
-            "StageName": "MATCHDAY 14",
-            "EventStartDate": "2026-11-28 23:30:00",
-            "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Elche vs Atletico Madrid live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795680601540x302.jpg",
-            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1795680601540x302.jpg",
-            "IsFreeToWatch": false,
-            "Status": "Upcoming",
-            "CategoryId": 827,
-            "UrlSlug": "laliga--elche-vs-atletico-madrid-live"
         },
         {
             "EntityId": 19982,
@@ -270,6 +225,34 @@
             "Status": "Upcoming",
             "CategoryId": 827,
             "UrlSlug": "laliga--deportivo-vs-barcelona-live"
+        },
+        {
+            "EntityId": 19984,
+            "VideoName": "Toulouse vs Rennes",
+            "CategoryName": "French Ligue 1 2026/27",
+            "StageName": "MATCHDAY 12",
+            "EventStartDate": "2026-11-29 22:15:00",
+            "Description": "Watch Toulouse vs Rennes live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Toulouse vs Rennes match will take place on 29-Nov, Sunday, at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795602534540x302.jpg",
+            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1795602534540x302.jpg",
+            "IsFreeToWatch": false,
+            "Status": "Upcoming",
+            "CategoryId": 1115,
+            "UrlSlug": "toulouse-vs-rennes-ligue-one-live-match"
+        },
+        {
+            "EntityId": 20257,
+            "VideoName": "Celta vs Villarreal",
+            "CategoryName": "LaLiga 2026/27",
+            "StageName": "MATCHDAY 14",
+            "EventStartDate": "2026-11-29 23:30:00",
+            "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Celta vs Villarreal live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795682429540x302.jpg",
+            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1795682429540x302.jpg",
+            "IsFreeToWatch": false,
+            "Status": "Upcoming",
+            "CategoryId": 827,
+            "UrlSlug": "laliga--celta-vs-villarreal-live"
         }
     ]
 }

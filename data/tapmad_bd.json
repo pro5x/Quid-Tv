@@ -1,7 +1,7 @@
 {
     "HeaderInfo": {
         "PlaylistName": "Tapmad Matches Metadata",
-        "LastUpdate": "02:15 PM 30-11-2026",
+        "LastUpdate": "02:30 PM 30-11-2026",
         "Telegram": "https://t.me/livesportsplay",
         "Owner": "Albatr0sss"
     },
@@ -193,32 +193,32 @@
             "UrlSlug": "afc-champions-league-elite-Port FC vs Kashima Antlers"
         },
         {
-            "EntityId": 20557,
-            "VideoName": "FC Machida Zelvia (JPN) vs Tampines Rovers FC (SGP)",
+            "EntityId": 20627,
+            "VideoName": "Knockout Stage Draw",
+            "CategoryName": "AFC Women's Champions League 2026/27",
+            "StageName": "Draw",
+            "EventStartDate": "2026-12-03 13:00:00",
+            "Description": "Watch the AFC Women's Champions League 2025/26 live online on tapmad. The AFC Women's Champions League 2025/26 2026 is Asia’s premier international women’s football tournament, featuring top national teams competing for continental glory and qualification to global championships. Watch the AFC Women's Asian Cup on 03-Dec at 01:00 PM on tapmad via web, app, or smart TV.",
+            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796026504540x302.jpg",
+            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796026504540x302.jpg",
+            "IsFreeToWatch": false,
+            "Status": "Upcoming",
+            "CategoryId": 953,
+            "UrlSlug": "AFC Women's Champions League-Knockout Stage Draw"
+        },
+        {
+            "EntityId": 20572,
+            "VideoName": "Adelaide United FC (AUS) vs BG Pathum United (THA)",
             "CategoryName": "AFC Champions League Two 2026/27",
             "StageName": "MATCHDAY 6",
             "EventStartDate": "2026-12-03 16:00:00",
-            "Description": "Watch FC Machida Zelvia vs Tampines Rovers FC live online on tapmad. The AFC Champions League Two FC Machida Zelvia vs Tampines Rovers FC match is scheduled to take place on 03-Dec,  at 04:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796022662540x302.jpg",
-            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796022662540x302.jpg",
+            "Description": "Watch Adelaide United FC vs BG Pathum United live online on tapmad. The AFC Champions League Two Adelaide United FC vs BG Pathum United match is scheduled to take place on 03-Dec,  at 04:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796024755540x302.jpg",
+            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796024755540x302.jpg",
             "IsFreeToWatch": false,
             "Status": "Upcoming",
             "CategoryId": 829,
             "UrlSlug": "afc-champions-league-two"
-        },
-        {
-            "EntityId": 17099,
-            "VideoName": "Al-Riyadh vs Al-Hilal",
-            "CategoryName": "Saudi Pro League 2026/27",
-            "StageName": "MATCHDAY 9",
-            "EventStartDate": "2026-12-21 20:45:00",
-            "Description": "The  match of the Saudi Pro League  brings together some of the biggest football clubs and stars for another exciting season of top-flight Saudi football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Al-Riyadh vs Al-Hilal live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1792147708540x302.jpg",
-            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1792147708540x302.jpg",
-            "IsFreeToWatch": false,
-            "Status": "Upcoming",
-            "CategoryId": 799,
-            "UrlSlug": "saudi-pro-league--al-riyadh-vs-al-hilal-live"
         }
     ]
 }

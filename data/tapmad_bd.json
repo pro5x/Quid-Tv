@@ -1,83 +1,15 @@
 {
     "HeaderInfo": {
         "PlaylistName": "Tapmad Matches Metadata",
-        "LastUpdate": "06:45 PM 01-12-2026",
+        "LastUpdate": "07:00 PM 01-12-2026",
         "Telegram": "https://t.me/livesportsplay",
         "Owner": "Albatr0sss"
     },
     "Stats": {
-        "LiveCount": 7,
+        "LiveCount": 3,
         "UpcomingCount": 15
     },
     "Matches": [
-        {
-            "EntityId": 19218,
-            "VideoName": "Melbourne Renegades Women vs Brisbane Heat Women",
-            "CategoryName": "Women's Big Bash League 2026",
-            "StageName": "Knockout",
-            "EventStartDate": "2026-12-01 14:10:00",
-            "Description": "Watch Women's Big Bash League 2026 live on tapmad. The MLR vs BRH brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 41st T20I is scheduled to be played on 01-Dec-2026 at 01:10 PM . Fans can watch Women's Big Bash League 2026live on tapmad via web, app, or smart TV.",
-            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796026908540x302.jpg",
-            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796026908540x302.jpg",
-            "IsFreeToWatch": false,
-            "Status": "Live",
-            "CategoryId": 1247,
-            "UrlSlug": "mlr-vs-brh-41st-t20i-live",
-            "stream_url": [
-                "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-            ]
-        },
-        {
-            "EntityId": 20444,
-            "VideoName": "FC Pohang Steelers (KOR) vs Shanghai Port FC (CHN)",
-            "CategoryName": "AFC Champions League Elite 2026/27",
-            "StageName": "MATCHDAY 6",
-            "EventStartDate": "2026-12-01 16:00:00",
-            "Description": "Watch FC Pohang Steelers vs Shanghai Port FC live online on tapmad. The AFC Champions League Elite FC Pohang Steelers vs Shanghai Port FC match is scheduled to take place on 01-Dec,  at 04:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
-            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795684024540x302.jpg",
-            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1795684024540x302.jpg",
-            "IsFreeToWatch": false,
-            "Status": "Live",
-            "CategoryId": 828,
-            "UrlSlug": "afc-champions-league-elite-FC Pohang Steelers vs Shanghai Port FC",
-            "stream_url": [
-                "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
-            ]
-        },
-        {
-            "EntityId": 20439,
-            "VideoName": "Kashiwa Reysol (JPN) vs Cong An Ha Noi FC (VIE)",
-            "CategoryName": "AFC Champions League Elite 2026/27",
-            "StageName": "MATCHDAY 6",
-            "EventStartDate": "2026-12-01 16:00:00",
-            "Description": "Watch Kashiwa Reysol vs Cong An Ha Noi FC live online on tapmad. The AFC Champions League Elite Kashiwa Reysol vs Cong An Ha Noi FC match is scheduled to take place on 01-Dec,  at 04:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
-            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795683525540x302.jpg",
-            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1795683525540x302.jpg",
-            "IsFreeToWatch": false,
-            "Status": "Live",
-            "CategoryId": 828,
-            "UrlSlug": "afc-champions-league-elite-Kashiwa Reysol vs Cong An Ha Noi FC",
-            "stream_url": [
-                "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
-            ]
-        },
-        {
-            "EntityId": 20434,
-            "VideoName": "Vissel Kobe (JPN) vs Newcastle Jets FC (AUS)",
-            "CategoryName": "AFC Champions League Elite 2026/27",
-            "StageName": "MATCHDAY 6",
-            "EventStartDate": "2026-12-01 16:00:00",
-            "Description": "Watch Vissel Kobe vs Newcastle Jets FC live online on tapmad. The AFC Champions League Elite Vissel Kobe vs Newcastle Jets FC match is scheduled to take place on 01-Dec,  at 04:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
-            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795683232540x302.jpg",
-            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1795683232540x302.jpg",
-            "IsFreeToWatch": false,
-            "Status": "Live",
-            "CategoryId": 828,
-            "UrlSlug": "afc-champions-league-elite-Vissel Kobe vs Newcastle Jets FC",
-            "stream_url": [
-                "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8"
-            ]
-        },
         {
             "EntityId": 20459,
             "VideoName": "Buriram United (THA) vs Kyoto Sanga F.C. (JPN)",

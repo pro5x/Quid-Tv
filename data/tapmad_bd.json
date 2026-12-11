@@ -1,12 +1,12 @@
 {
     "HeaderInfo": {
         "PlaylistName": "Tapmad Matches Metadata",
-        "LastUpdate": "08:15 AM 11-12-2026",
+        "LastUpdate": "08:30 AM 11-12-2026",
         "Telegram": "https://t.me/livesportsplay",
         "Owner": "Albatr0sss"
     },
     "Stats": {
-        "LiveCount": 0,
+        "LiveCount": 1,
         "UpcomingCount": 15
     },
     "Matches": [
@@ -15,14 +15,17 @@
             "VideoName": "Australia vs New Zealand",
             "CategoryName": "New Zealand Tour of Australia 2026/27",
             "StageName": "1st Test",
-            "EventStartDate": "2026-12-11 08:20:00",
+            "EventStartDate": "2026-12-09 08:20:00",
             "Description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st Test is scheduled to be played on 09-Dec-2026 at 07:20 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
             "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028645540x302.jpg",
             "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796028645540x302.jpg",
             "IsFreeToWatch": false,
-            "Status": "Upcoming",
+            "Status": "Live",
             "CategoryId": 1404,
-            "UrlSlug": "aus-vs-nz-1st-test-live"
+            "UrlSlug": "aus-vs-nz-1st-test-live",
+            "stream_url": [
+                "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+            ]
         },
         {
             "EntityId": 21091,
@@ -219,6 +222,20 @@
             "Status": "Upcoming",
             "CategoryId": 1115,
             "UrlSlug": "ol-vs-marseille-ligue-one-live-match"
+        },
+        {
+            "EntityId": 20816,
+            "VideoName": "Brisbane Heat vs Sydney Sixers",
+            "CategoryName": "Big Bash League 2026/27",
+            "StageName": "Group Stage",
+            "EventStartDate": "2026-12-15 14:15:00",
+            "Description": "Watch Big Bash League 2026/27 live on tapmad. The BRH vs SYS brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd T20 is scheduled to be played on 15-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
+            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796284995540x302.jpg",
+            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796284995540x302.jpg",
+            "IsFreeToWatch": false,
+            "Status": "Upcoming",
+            "CategoryId": 1421,
+            "UrlSlug": "brh-vs-sys-2nd-t20-live"
         }
     ]
 }

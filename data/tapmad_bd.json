@@ -1,32 +1,15 @@
 {
     "HeaderInfo": {
         "PlaylistName": "Tapmad Matches Metadata",
-        "LastUpdate": "09:45 PM 12-12-2026",
+        "LastUpdate": "10:00 PM 12-12-2026",
         "Telegram": "https://t.me/livesportsplay",
         "Owner": "Albatr0sss"
     },
     "Stats": {
-        "LiveCount": 2,
+        "LiveCount": 4,
         "UpcomingCount": 15
     },
     "Matches": [
-        {
-            "EntityId": 20758,
-            "VideoName": "Levante vs Alaves",
-            "CategoryName": "LaLiga 2026/27",
-            "StageName": "MATCHDAY 16",
-            "EventStartDate": "2026-12-12 19:00:00",
-            "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Levante vs Alaves live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/17969823311020x576.jpg",
-            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/17969823311020x576.jpg",
-            "IsFreeToWatch": false,
-            "Status": "Live",
-            "CategoryId": 827,
-            "UrlSlug": "laliga--levante-vs-alaves-live",
-            "stream_url": [
-                "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-            ]
-        },
         {
             "EntityId": 20756,
             "VideoName": "Villarreal vs Rayo Vallecano",
@@ -54,9 +37,12 @@
             "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796642760540x302.jpg",
             "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796642760540x302.jpg",
             "IsFreeToWatch": false,
-            "Status": "Upcoming",
+            "Status": "Live",
             "CategoryId": 275,
-            "UrlSlug": "pfl-2026-Boris-Esperanca-vs-Samuel-live"
+            "UrlSlug": "pfl-2026-Boris-Esperanca-vs-Samuel-live",
+            "stream_url": [
+                "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
+            ]
         },
         {
             "EntityId": 20677,
@@ -68,9 +54,12 @@
             "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796978959540x302.jpg",
             "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796978959540x302.jpg",
             "IsFreeToWatch": false,
-            "Status": "Upcoming",
+            "Status": "Live",
             "CategoryId": 799,
-            "UrlSlug": "saudi-pro-league--al-nassr-vs-al-shabab-live"
+            "UrlSlug": "saudi-pro-league--al-nassr-vs-al-shabab-live",
+            "stream_url": [
+                "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
+            ]
         },
         {
             "EntityId": 20662,
@@ -82,9 +71,12 @@
             "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809380540x302.jpg",
             "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809380540x302.jpg",
             "IsFreeToWatch": false,
-            "Status": "Upcoming",
+            "Status": "Live",
             "CategoryId": 1115,
-            "UrlSlug": "psg-vs-paris fc-ligue-one-live-match"
+            "UrlSlug": "psg-vs-paris fc-ligue-one-live-match",
+            "stream_url": [
+                "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
+            ]
         },
         {
             "EntityId": 20754,
@@ -253,6 +245,48 @@
             "Status": "Upcoming",
             "CategoryId": 827,
             "UrlSlug": "laliga--deportivo-vs-athletic-live"
+        },
+        {
+            "EntityId": 20668,
+            "VideoName": "Rennes vs Monaco",
+            "CategoryName": "French Ligue 1 2026/27",
+            "StageName": "MATCHDAY 14",
+            "EventStartDate": "2026-12-13 22:15:00",
+            "Description": "Watch Rennes vs Monaco live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Rennes vs Monaco match will take place on 13-Dec, Sunday, at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818529540x302.jpg",
+            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796818530540x302.jpg",
+            "IsFreeToWatch": false,
+            "Status": "Upcoming",
+            "CategoryId": 1115,
+            "UrlSlug": "rennes-vs-monaco-ligue-one-live-match"
+        },
+        {
+            "EntityId": 20760,
+            "VideoName": "Real Sociedad vs Getafe",
+            "CategoryName": "LaLiga 2026/27",
+            "StageName": "MATCHDAY 16",
+            "EventStartDate": "2026-12-13 23:30:00",
+            "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Real Sociedad vs Getafe live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796985769540x302.jpg",
+            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796985769540x302.jpg",
+            "IsFreeToWatch": false,
+            "Status": "Upcoming",
+            "CategoryId": 827,
+            "UrlSlug": "laliga--real-sociedad-vs-getafe-live"
+        },
+        {
+            "EntityId": 20669,
+            "VideoName": "OL vs Marseille",
+            "CategoryName": "French Ligue 1 2026/27",
+            "StageName": "MATCHDAY 14",
+            "EventStartDate": "2026-12-14 01:45:00",
+            "Description": "Watch OL vs Marseille live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The OL vs Marseille match will take place on 14-Dec, Monday, at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818787540x302.jpg",
+            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796818787540x302.jpg",
+            "IsFreeToWatch": false,
+            "Status": "Upcoming",
+            "CategoryId": 1115,
+            "UrlSlug": "ol-vs-marseille-ligue-one-live-match"
         }
     ]
 }

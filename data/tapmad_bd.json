@@ -1,12 +1,12 @@
 {
     "HeaderInfo": {
         "PlaylistName": "Tapmad Matches Metadata",
-        "LastUpdate": "10:45 PM 15-12-2026",
+        "LastUpdate": "11:00 PM 15-12-2026",
         "Telegram": "https://t.me/livesportsplay",
         "Owner": "Albatr0sss"
     },
     "Stats": {
-        "LiveCount": 1,
+        "LiveCount": 2,
         "UpcomingCount": 15
     },
     "Matches": [
@@ -37,9 +37,12 @@
             "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797227444540x302.jpg",
             "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797227444540x302.jpg",
             "IsFreeToWatch": false,
-            "Status": "Upcoming",
+            "Status": "Live",
             "CategoryId": 799,
-            "UrlSlug": "saudi-pro-league--al-ahli-vs-al-ettifaq-live"
+            "UrlSlug": "saudi-pro-league--al-ahli-vs-al-ettifaq-live",
+            "stream_url": [
+                "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
+            ]
         },
         {
             "EntityId": 20817,
@@ -236,6 +239,20 @@
             "Status": "Upcoming",
             "CategoryId": 799,
             "UrlSlug": "saudi-pro-league--al-khaleej-vs-diriyah-live"
+        },
+        {
+            "EntityId": 21174,
+            "VideoName": "Qualifying - Sharjah",
+            "CategoryName": "UIM F1H2O World Championship 2026",
+            "StageName": "Qualification Race",
+            "EventStartDate": "2026-12-19 12:10:00",
+            "Description": "Watch UIM F1H2O World Championship live on tapmad and experience the excitement of the world’s premier powerboat racing championship. Featuring elite racers, high-speed action, and intense battles on water circuits across the globe, every event delivers nonstop adrenaline and thrilling moments. From dramatic overtakes to championship-defining races, stream all the action live in HD anytime on tapmad via app, web, or smart TV.",
+            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797287922540x302.jpg",
+            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797287922540x302.jpg",
+            "IsFreeToWatch": false,
+            "Status": "Upcoming",
+            "CategoryId": 438,
+            "UrlSlug": "qualifying---sharjah"
         }
     ]
 }

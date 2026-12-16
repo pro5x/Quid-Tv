@@ -1,7 +1,7 @@
 {
     "HeaderInfo": {
         "PlaylistName": "Tapmad Matches Metadata",
-        "LastUpdate": "05:00 PM 16-12-2026",
+        "LastUpdate": "05:15 PM 16-12-2026",
         "Telegram": "https://t.me/livesportsplay",
         "Owner": "Albatr0sss"
     },
@@ -215,6 +215,20 @@
             "UrlSlug": "saudi-pro-league--al-khaleej-vs-diriyah-live"
         },
         {
+            "EntityId": 21157,
+            "VideoName": "World Championship Endurance Race",
+            "CategoryName": "FEI Endurance World Championships 2026",
+            "StageName": "Match",
+            "EventStartDate": "2026-12-19 07:15:00",
+            "Description": "Watch FEI Endurance World Championship 2026 live on tapmad. Hosted at Butheeb International Endurance Village in Abu Dhabi, UAE, the prestigious championship brings the world's top endurance riders and horses together to compete for individual and team world titles. Experience an extraordinary test of stamina, strategy, horsemanship, and horse welfare across a challenging 160km desert course. Follow every stage, veterinary checkpoint, and championship moment. Watch FEI Endurance World Championship 2026 live in HD on tapmad via app, web, or Smart TV.",
+            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797417147540x302.jpg",
+            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797417147540x302.jpg",
+            "IsFreeToWatch": false,
+            "Status": "Upcoming",
+            "CategoryId": 1480,
+            "UrlSlug": "fei-endurance-world-championship-butheeb-2026"
+        },
+        {
             "EntityId": 21174,
             "VideoName": "Qualifying - Sharjah",
             "CategoryName": "UIM F1H2O World Championship 2026",
@@ -241,20 +255,6 @@
             "Status": "Upcoming",
             "CategoryId": 1421,
             "UrlSlug": "sct-vs-sys-6th-t20-live"
-        },
-        {
-            "EntityId": 20717,
-            "VideoName": "India vs Sri Lanka",
-            "CategoryName": "Sri Lanka Tour of India 2026",
-            "StageName": "3rd ODI",
-            "EventStartDate": "2026-12-19 14:30:00",
-            "Description": "Watch Sri Lanka Tour of India 2026 live on tapmad. The IND vs SL brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 3rd ODI is scheduled to be played on 19-Dec-2026 at 01:30 PM . Fans can watch Sri Lanka Tour of India 2026live on tapmad via web, app, or smart TV.",
-            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796886853540x302.jpg",
-            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796886853540x302.jpg",
-            "IsFreeToWatch": false,
-            "Status": "Upcoming",
-            "CategoryId": 1405,
-            "UrlSlug": "ind-vs-sl-3rd-odi-live"
         }
     ]
 }

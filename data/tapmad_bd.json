@@ -1,32 +1,15 @@
 {
     "HeaderInfo": {
         "PlaylistName": "Tapmad Matches Metadata",
-        "LastUpdate": "10:15 PM 17-12-2026",
+        "LastUpdate": "10:30 PM 17-12-2026",
         "Telegram": "https://t.me/livesportsplay",
         "Owner": "Albatr0sss"
     },
     "Stats": {
-        "LiveCount": 3,
+        "LiveCount": 2,
         "UpcomingCount": 15
     },
     "Matches": [
-        {
-            "EntityId": 20705,
-            "VideoName": "South Africa vs England",
-            "CategoryName": "England Tour of South Africa 2026/27",
-            "StageName": "1st Test",
-            "EventStartDate": "2026-12-17 14:00:00",
-            "Description": "Watch England Tour of South Africa 2026/27 live on tapmad. The SA vs ENG brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st Test is scheduled to be played on 17-Dec-2026 at 02:00 PM . Fans can watch England Tour of South Africa 2026/27live on tapmad via web, app, or smart TV.",
-            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796034944540x302.jpg",
-            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796034944540x302.jpg",
-            "IsFreeToWatch": false,
-            "Status": "Live",
-            "CategoryId": 1403,
-            "UrlSlug": "sa-vs-eng-1st-test-live",
-            "stream_url": [
-                "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
-            ]
-        },
         {
             "EntityId": 20681,
             "VideoName": "Al-Riyadh vs Al-Ittihad",
@@ -74,6 +57,20 @@
             "Status": "Upcoming",
             "CategoryId": 1404,
             "UrlSlug": "aus-vs-nz-2nd-test-live"
+        },
+        {
+            "EntityId": 20705,
+            "VideoName": "South Africa vs England",
+            "CategoryName": "England Tour of South Africa 2026/27",
+            "StageName": "1st Test",
+            "EventStartDate": "2026-12-18 14:00:00",
+            "Description": "Watch England Tour of South Africa 2026/27 live on tapmad. The SA vs ENG brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st Test is scheduled to be played on 17-Dec-2026 at 02:00 PM . Fans can watch England Tour of South Africa 2026/27live on tapmad via web, app, or smart TV.",
+            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796034944540x302.jpg",
+            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796034944540x302.jpg",
+            "IsFreeToWatch": false,
+            "Status": "Upcoming",
+            "CategoryId": 1403,
+            "UrlSlug": "sa-vs-eng-1st-test-live"
         },
         {
             "EntityId": 20819,
@@ -256,20 +253,6 @@
             "Status": "Upcoming",
             "CategoryId": 827,
             "UrlSlug": "laliga--valencia-vs-espanyol-live"
-        },
-        {
-            "EntityId": 21163,
-            "VideoName": "Lapilus vs Mckee",
-            "CategoryName": "PFL 2026",
-            "StageName": "Final",
-            "EventStartDate": "2026-12-19 22:00:00",
-            "Description": "Watch Lapilus vs Mckee live online on tapmad. The PFL 2026 will feature the world's greatest MMA fighters going up against each other on the grandest stage. The Lapilus vs Mckee fight will take place on 19-Dec, at 10:00 PM. Enjoy the deadliest knockouts, fierce punches, and match-winning moments in HD and ad-free on tapmad!",
-            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797289635540x302.jpg",
-            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797289635540x302.jpg",
-            "IsFreeToWatch": false,
-            "Status": "Upcoming",
-            "CategoryId": 275,
-            "UrlSlug": "pfl-2026-Lapilus-vs-Mckee-live"
         }
     ]
 }

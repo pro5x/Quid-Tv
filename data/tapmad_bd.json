@@ -1,32 +1,15 @@
 {
     "HeaderInfo": {
         "PlaylistName": "Tapmad Matches Metadata",
-        "LastUpdate": "02:30 PM 18-12-2026",
+        "LastUpdate": "02:45 PM 18-12-2026",
         "Telegram": "https://t.me/livesportsplay",
         "Owner": "Albatr0sss"
     },
     "Stats": {
-        "LiveCount": 4,
+        "LiveCount": 6,
         "UpcomingCount": 15
     },
     "Matches": [
-        {
-            "EntityId": 20712,
-            "VideoName": "Australia vs New Zealand",
-            "CategoryName": "New Zealand Tour of Australia 2026/27",
-            "StageName": "2nd Test",
-            "EventStartDate": "2026-12-17 06:30:00",
-            "Description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd Test is scheduled to be played on 17-Dec-2026 at 05:30 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
-            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028814540x302.jpg",
-            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796028814540x302.jpg",
-            "IsFreeToWatch": false,
-            "Status": "Live",
-            "CategoryId": 1404,
-            "UrlSlug": "aus-vs-nz-2nd-test-live",
-            "stream_url": [
-                "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-            ]
-        },
         {
             "EntityId": 20705,
             "VideoName": "South Africa vs England",
@@ -62,23 +45,6 @@
             ]
         },
         {
-            "EntityId": 20902,
-            "VideoName": "MSL - Match Day 6",
-            "CategoryName": "Melbourne Super League Premiers 2026",
-            "StageName": "Group Stage",
-            "EventStartDate": "2026-12-18 04:00:00",
-            "Description": "Watch Melbourne Super League Premiers 2026 – Match Day 6 live on tapmad for FREE. Get ready for exciting T20 cricket action as teams compete in Melbourne's domestic league, showcasing explosive batting, powerful sixes, crucial wickets, and thrilling performances. Catch all the matches and key moments from the opening day across 4 regions. Watch Melbourne Super League Premiers 2026 live in HD on tapmad via app, web, or Smart TV.",
-            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797409986540x302.jpg",
-            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797409986540x302.jpg",
-            "IsFreeToWatch": true,
-            "Status": "Live",
-            "CategoryId": 1412,
-            "UrlSlug": "melbourne-super-league-premiers-2026-match-day-6",
-            "stream_url": [
-                "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
-            ]
-        },
-        {
             "EntityId": 20398,
             "VideoName": "Arambagh Krira Shangha vs Fakirerpool Young Mens Club",
             "CategoryName": "Bangladesh Football League 2026/27",
@@ -88,9 +54,12 @@
             "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797541217540x302.jpg",
             "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797541217540x302.jpg",
             "IsFreeToWatch": false,
-            "Status": "Upcoming",
+            "Status": "Live",
             "CategoryId": 1105,
-            "UrlSlug": "bangladesh-football-league-2026"
+            "UrlSlug": "bangladesh-football-league-2026",
+            "stream_url": [
+                "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8"
+            ]
         },
         {
             "EntityId": 20396,
@@ -102,9 +71,12 @@
             "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797233693540x302.jpg",
             "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797233693540x302.jpg",
             "IsFreeToWatch": false,
-            "Status": "Upcoming",
+            "Status": "Live",
             "CategoryId": 1105,
-            "UrlSlug": "bangladesh-football-league-2026"
+            "UrlSlug": "bangladesh-football-league-2026",
+            "stream_url": [
+                "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8"
+            ]
         },
         {
             "EntityId": 20395,
@@ -116,9 +88,12 @@
             "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797233614540x302.jpg",
             "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797233614540x302.jpg",
             "IsFreeToWatch": false,
-            "Status": "Upcoming",
+            "Status": "Live",
             "CategoryId": 1105,
-            "UrlSlug": "bangladesh-football-league-2026"
+            "UrlSlug": "bangladesh-football-league-2026",
+            "stream_url": [
+                "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8"
+            ]
         },
         {
             "EntityId": 20394,
@@ -130,9 +105,12 @@
             "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797233526540x302.jpg",
             "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797233526540x302.jpg",
             "IsFreeToWatch": false,
-            "Status": "Upcoming",
+            "Status": "Live",
             "CategoryId": 1105,
-            "UrlSlug": "bangladesh-football-league-2026"
+            "UrlSlug": "bangladesh-football-league-2026",
+            "stream_url": [
+                "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
+            ]
         },
         {
             "EntityId": 20683,
@@ -147,6 +125,20 @@
             "Status": "Upcoming",
             "CategoryId": 799,
             "UrlSlug": "saudi-pro-league--al-khaleej-vs-diriyah-live"
+        },
+        {
+            "EntityId": 20712,
+            "VideoName": "Australia vs New Zealand",
+            "CategoryName": "New Zealand Tour of Australia 2026/27",
+            "StageName": "2nd Test",
+            "EventStartDate": "2026-12-19 06:30:00",
+            "Description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd Test is scheduled to be played on 17-Dec-2026 at 05:30 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
+            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028814540x302.jpg",
+            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796028814540x302.jpg",
+            "IsFreeToWatch": false,
+            "Status": "Upcoming",
+            "CategoryId": 1404,
+            "UrlSlug": "aus-vs-nz-2nd-test-live"
         },
         {
             "EntityId": 21157,
@@ -287,6 +279,48 @@
             "Status": "Upcoming",
             "CategoryId": 827,
             "UrlSlug": "laliga--valencia-vs-espanyol-live"
+        },
+        {
+            "EntityId": 21163,
+            "VideoName": "Lapilus vs Mckee",
+            "CategoryName": "PFL 2026",
+            "StageName": "Final",
+            "EventStartDate": "2026-12-19 22:00:00",
+            "Description": "Watch Lapilus vs Mckee live online on tapmad. The PFL 2026 will feature the world's greatest MMA fighters going up against each other on the grandest stage. The Lapilus vs Mckee fight will take place on 19-Dec, at 10:00 PM. Enjoy the deadliest knockouts, fierce punches, and match-winning moments in HD and ad-free on tapmad!",
+            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797289635540x302.jpg",
+            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797289635540x302.jpg",
+            "IsFreeToWatch": false,
+            "Status": "Upcoming",
+            "CategoryId": 275,
+            "UrlSlug": "pfl-2026-Lapilus-vs-Mckee-live"
+        },
+        {
+            "EntityId": 20768,
+            "VideoName": "Osasuna vs Villarreal",
+            "CategoryName": "LaLiga 2026/27",
+            "StageName": "MATCHDAY 17",
+            "EventStartDate": "2026-12-19 23:30:00",
+            "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Osasuna vs Villarreal live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797412350540x302.jpg",
+            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797412350540x302.jpg",
+            "IsFreeToWatch": false,
+            "Status": "Upcoming",
+            "CategoryId": 827,
+            "UrlSlug": "laliga--osasuna-vs-villarreal-live"
+        },
+        {
+            "EntityId": 20762,
+            "VideoName": "Barcelona vs Real Sociedad",
+            "CategoryName": "LaLiga 2026/27",
+            "StageName": "MATCHDAY 17",
+            "EventStartDate": "2026-12-20 02:00:00",
+            "Description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Barcelona vs Real Sociedad live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797413590540x302.jpg",
+            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797413590540x302.jpg",
+            "IsFreeToWatch": false,
+            "Status": "Upcoming",
+            "CategoryId": 827,
+            "UrlSlug": "laliga--barcelona-vs-real-sociedad-live"
         }
     ]
 }

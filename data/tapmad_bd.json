@@ -1,15 +1,33 @@
 {
     "HeaderInfo": {
         "PlaylistName": "Tapmad Matches Metadata",
-        "LastUpdate": "06:00 AM 21-12-2026",
+        "LastUpdate": "06:15 AM 21-12-2026",
         "Telegram": "https://t.me/livesportsplay",
         "Owner": "Albatr0sss"
     },
     "Stats": {
-        "LiveCount": 1,
-        "UpcomingCount": 10
+        "LiveCount": 2,
+        "UpcomingCount": 9
     },
     "Matches": [
+        {
+            "EntityId": 20712,
+            "VideoName": "Australia vs New Zealand",
+            "CategoryName": "New Zealand Tour of Australia 2026/27",
+            "StageName": "2nd Test",
+            "EventStartDate": "2026-12-17 06:30:00",
+            "Description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd Test is scheduled to be played on 17-Dec-2026 at 05:30 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
+            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028814540x302.jpg",
+            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796028814540x302.jpg",
+            "IsFreeToWatch": false,
+            "Status": "Live",
+            "CategoryId": 1404,
+            "UrlSlug": "aus-vs-nz-2nd-test-live",
+            "stream_url": [
+                "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+                "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
+            ]
+        },
         {
             "EntityId": 20918,
             "VideoName": "MSL - Matchday 8",
@@ -26,20 +44,6 @@
             "stream_url": [
                 "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
             ]
-        },
-        {
-            "EntityId": 20712,
-            "VideoName": "Australia vs New Zealand",
-            "CategoryName": "New Zealand Tour of Australia 2026/27",
-            "StageName": "2nd Test",
-            "EventStartDate": "2026-12-21 06:30:00",
-            "Description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd Test is scheduled to be played on 17-Dec-2026 at 05:30 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
-            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028814540x302.jpg",
-            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796028814540x302.jpg",
-            "IsFreeToWatch": false,
-            "Status": "Upcoming",
-            "CategoryId": 1404,
-            "UrlSlug": "aus-vs-nz-2nd-test-live"
         },
         {
             "EntityId": 20822,

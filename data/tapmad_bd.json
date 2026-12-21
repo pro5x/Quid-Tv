@@ -1,13 +1,13 @@
 {
     "HeaderInfo": {
         "PlaylistName": "Tapmad Matches Metadata",
-        "LastUpdate": "02:15 PM 21-12-2026",
+        "LastUpdate": "02:30 PM 21-12-2026",
         "Telegram": "https://t.me/livesportsplay",
         "Owner": "Albatr0sss"
     },
     "Stats": {
-        "LiveCount": 1,
-        "UpcomingCount": 9
+        "LiveCount": 2,
+        "UpcomingCount": 8
     },
     "Matches": [
         {
@@ -38,9 +38,12 @@
             "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797453877540x302.jpg",
             "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797453877540x302.jpg",
             "IsFreeToWatch": false,
-            "Status": "Upcoming",
+            "Status": "Live",
             "CategoryId": 1421,
-            "UrlSlug": "sta-vs-brh-8th-t20-live"
+            "UrlSlug": "sta-vs-brh-8th-t20-live",
+            "stream_url": [
+                "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+            ]
         },
         {
             "EntityId": 17099,

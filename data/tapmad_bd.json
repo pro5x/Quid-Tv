@@ -1,12 +1,12 @@
 {
     "HeaderInfo": {
         "PlaylistName": "Tapmad Matches Metadata",
-        "LastUpdate": "09:45 PM 01-01-2027",
+        "LastUpdate": "10:00 PM 01-01-2027",
         "Telegram": "https://t.me/livesportsplay",
         "Owner": "Albatr0sss"
     },
     "Stats": {
-        "LiveCount": 1,
+        "LiveCount": 2,
         "UpcomingCount": 15
     },
     "Matches": [
@@ -38,9 +38,12 @@
             "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798708306540x302.jpg",
             "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798708306540x302.jpg",
             "IsFreeToWatch": false,
-            "Status": "Upcoming",
+            "Status": "Live",
             "CategoryId": 799,
-            "UrlSlug": "saudi-pro-league--al-nassr-vs-al-hilal-live"
+            "UrlSlug": "saudi-pro-league--al-nassr-vs-al-hilal-live",
+            "stream_url": [
+                "https://t-prod-bd.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+            ]
         },
         {
             "EntityId": 20835,
@@ -237,6 +240,20 @@
             "Status": "Upcoming",
             "CategoryId": 1115,
             "UrlSlug": "le mans-vs-ol-ligue-one-live-match"
+        },
+        {
+            "EntityId": 21278,
+            "VideoName": "LOSC vs Strasbourg",
+            "CategoryName": "French Ligue 1 2026/27",
+            "StageName": "MATCHDAY 15",
+            "EventStartDate": "2027-01-03 22:15:00",
+            "Description": "Watch LOSC vs Strasbourg live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The LOSC vs Strasbourg match will take place on 03-Jan, Sunday, at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+            "ThumbnailStandard": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798528847540x302.jpg",
+            "ThumbnailTV": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798528847540x302.jpg",
+            "IsFreeToWatch": false,
+            "Status": "Upcoming",
+            "CategoryId": 1115,
+            "UrlSlug": "losc-vs-strasbourg-ligue-one-live-match"
         }
     ]
 }
